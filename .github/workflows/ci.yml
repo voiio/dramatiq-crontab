@@ -85,7 +85,7 @@ jobs:
           uv pip install --no-deps .
       - run: uv pip list
       - run: uv run --no-project python -m pytest
-      - uses: codecov/codecov-action@v7.1.1
+      - uses: codecov/codecov-action@v7.2.0
         with:
           use_oidc: true
           files: coverage.xml
